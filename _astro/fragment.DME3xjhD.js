@@ -1,0 +1,1 @@
+function e(e){let t=e.replace(/^#/,``).split(`:~:`,1)[0]??``;try{return decodeURIComponent(t)}catch{return t}}function t(t){return e(t.location?.hash??``)}function n(t){let n=t.ownerDocument.location;if(!n)return``;try{let r=new URL(t.href);return r.origin===n.origin&&r.pathname===n.pathname&&r.search===n.search?e(r.hash):``}catch{return``}}export{n,t};
